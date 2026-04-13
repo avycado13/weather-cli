@@ -1,0 +1,17 @@
+[project]
+name = "weather-cli"
+version = "0.1.0"
+description = "a small weather cli for resolution"
+readme = "README.md"
+authors = [
+    { name = "avycado13", email = "108358183+avycado13@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+weather = "weather_cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.4,<0.10.0"]
+build-backend = "uv_build"
